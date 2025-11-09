@@ -1,0 +1,51 @@
+body {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-style:normal;
+  }
+  
+  .container {
+    height: 250px;
+    max-width: 300px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 5px solid #131313;
+    background-image: url('image.jpg');
+    background-size: cover;
+   background-repeat: no-repeat;
+  }
+  
+  input[type="number"], button {
+    display: block;
+    margin-bottom: 10px;
+    background-color: #d6e0d6;
+  }
+  
+  button {
+    padding: 10px;
+    background-color:rgb(57, 30, 210);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+  }
+  
+  button:hover {
+    background-color: #a096ff;
+    box-shadow: 0 0 5px #a096ff, 0 0 25px #a096ff , 0 0 50px #a096ff, 0 0 200px #a096ff;
+  }
+  #result {
+    background-color:rgb(185, 183, 180);
+    width: 90px;
+    height: 20px;
+    border: 1px solid #d8363e;
+    padding: 5px;
+    overflow: auto;
+    text-align: left;
+}
+
+input:hover{
+  background-color: rgb(191, 248, 248);
+}
+#toUnit , #fromUnit{
+  background-color: burlywood;
+}
